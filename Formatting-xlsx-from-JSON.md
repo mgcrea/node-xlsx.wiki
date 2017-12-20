@@ -1,7 +1,7 @@
-#Formatting Rules
+# Formatting Rules
 
-##Workbook / Worksheet / Cell Object Description
-###This will look at js-xlsx formatting and how to do it in node-xlsx
+## Workbook / Worksheet / Cell Object Description
+### This will look at js-xlsx formatting and how to do it in node-xlsx
 
 js-xlsx conforms to the Common Spreadsheet Format (CSF):
 
